@@ -97,3 +97,7 @@ Over-the-shoulder view down onto the workbench, as a student would see a teacher
 | `pencil-outline-photo.jpg` | Real photo of the pencil outline on the block |
 
 All but the last are generated illustrations, downsized from `assets/intro-gpt/output/`.
+
+## Batch 2
+
+Nine more stills (film shots in natural wood, porthole close-ups, the order shot): see `batch-2/README.md`.
